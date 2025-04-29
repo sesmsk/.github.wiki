@@ -1,0 +1,1 @@
+Подробнее о компании и видах деятельности можно почитать на нашем сайте [https://sanepidemcenter.ru/](https://sanepidemcenter.ru/)
